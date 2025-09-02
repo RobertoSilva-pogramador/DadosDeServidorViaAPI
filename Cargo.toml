@@ -1,0 +1,19 @@
+[package]
+name = "perfomarce_do_processador"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+sysinfo = "x"
+clap = { version = "x", features = ["derive"] }
+serde = { version = "x", features = ["derive"] }
+serde_json = "x"
+toml = "x"
+lettre = "0.11"
+reqwest = { version = "0.x", features = ["json", "blocking"] }
+log = "0.x"
+env_logger = "x"
+actix-web = "x"
+once_cell = "x" 
+tokio = "x"
+
